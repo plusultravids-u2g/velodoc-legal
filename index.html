@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloDoc — Política de Privacidade &amp; Termos de Uso</title>
+  <style>
+    :root {
+      --navy: #0F2440;
+      --navy-soft: #1E3A5F;
+      --teal: #0F766E;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.8rem; letter-spacing: -0.02em; }
+    header p { margin: 0; opacity: 0.88; font-size: 0.98rem; }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .lang-btn {
+      border: 1px solid rgba(255,255,255,0.35);
+      background: transparent;
+      color: #fff;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 8px rgba(15, 36, 64, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+      font-size: 1.35rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 { color: var(--navy-soft); font-size: 1.05rem; margin-top: 22px; margin-bottom: 6px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 18px; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding-bottom: 36px;
+    }
+    a { color: var(--teal); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VeloDoc</h1>
+    <p id="header-sub">Política de Privacidade e Termos de Uso</p>
+    <div class="lang-bar">
+      <button class="lang-btn active" id="btn-pt" onclick="setLang('pt')">Português (BR)</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTUGUÊS (BR) -->
+    <div id="content-pt">
+      <section id="privacidade">
+        <h2>Política de Privacidade</h2>
+        <p class="meta">Última atualização: 30 de novembro de 2026 · Aplicativo: <strong>VeloDoc</strong> (<code>com.velodoc.app</code>)</p>
+
+        <p>O <strong>VeloDoc</strong> foi projetado com arquitetura <strong>100% offline-first</strong> para respeitar a privacidade de prestadores de serviço, autônomos e MEIs. Esta política explica como os dados são tratados no aplicativo.</p>
+
+        <h3>1. Dados armazenados exclusivamente no seu dispositivo</h3>
+        <p>Todas as informações que você cadastra no VeloDoc — dados da sua empresa (nome, telefone, CPF/CNPJ, logotipo, assinatura digital, chave Pix ou link de pagamento), cadastro de clientes, catálogo de serviços, orçamentos, recibos e PDFs gerados — ficam armazenados <strong>localmente apenas no seu aparelho</strong> (banco de dados SQLite local). Nós <strong>não</strong> possuímos servidor próprio para coletar, ler, vender ou armazenar os seus documentos ou dados de seus clientes.</p>
+
+        <h3>2. Backup e compartilhamento</h3>
+        <p>Quando você utiliza as funções de compartilhar PDF (WhatsApp, SMS, e-mail) ou exportar backup JSON, o envio ocorre diretamente a partir do seu dispositivo pelos aplicativos escolhidos por você. Você é o único responsável pela guarda segura dos arquivos de backup exportados.</p>
+
+        <h3>3. Serviços de terceiros (Anúncios e Assinaturas)</h3>
+        <ul>
+          <li><strong>Google AdMob (Plano Gratuito):</strong> utilizado para exibir banners discretos e anúncios premiados opcionais na versão gratuita. O Google pode coletar identificadores de publicidade, endereço IP aproximado e dados de desempenho de anúncios conforme a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. Assinantes do Plano Pro não visualizam anúncios.</li>
+          <li><strong>RevenueCat, Google Play e Apple App Store (Plano Pro):</strong> utilizados para processar e validar assinaturas. Não temos acesso a dados de cartão de crédito ou informações bancárias de pagamento; toda a cobrança é processada exclusivamente pela Google Play ou Apple App Store, e o RevenueCat recebe apenas identificadores anônimos de assinatura para liberar o acesso Pro. Consulte a <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">Política de Privacidade do RevenueCat</a>.</li>
+        </ul>
+
+        <h3>4. Permissões do dispositivo</h3>
+        <ul>
+          <li><strong>Galeria / Câmera (opcional):</strong> usada apenas se você escolher adicionar um logotipo da sua empresa aos documentos em PDF.</li>
+          <li><strong>Internet:</strong> usada apenas para exibição de anúncios (Plano Gratuito), validação de assinatura (Plano Pro) e abertura de links externos solicitados por você (como envio via WhatsApp).</li>
+        </ul>
+
+        <h3>5. Seus direitos e exclusão de dados (LGPD)</h3>
+        <p>Como seus dados de negócio permanecem no seu dispositivo, você tem controle total para editá-los, exportá-los ou apagá-los a qualquer momento excluindo os registros no aplicativo ou limpando os dados / desinstalando o VeloDoc.</p>
+
+        <h3>6. Contato</h3>
+        <p>Para dúvidas sobre privacidade ou solicitações relacionadas à LGPD, entre em contato pelo e-mail: <a href="mailto:atendimentoplusultravids@gmail.com"><strong>atendimentoplusultravids@gmail.com</strong></a>.</p>
+      </section>
+
+      <section id="termos">
+        <h2>Termos de Uso e Assinatura</h2>
+        <p class="meta">Última atualização: 30 de novembro de 2026</p>
+
+        <h3>1. Uso do aplicativo</h3>
+        <p>O VeloDoc é uma ferramenta de apoio comercial para criação rápida de orçamentos e recibos em PDF. Os documentos gerados têm caráter comercial/informativo e <strong>não substituem Nota Fiscal Eletrônica (NFS-e/NF-e)</strong> ou obrigações tributárias exigidas pela legislação do seu município ou país.</p>
+
+        <h3>2. Plano Gratuito e Plano Pro (Assinatura)</h3>
+        <ul>
+          <li>O Plano Gratuito permite criar até 5 documentos por mês (com opção de liberar créditos adicionais assistindo a anúncios premiados) e cadastrar até 10 itens no catálogo.</li>
+          <li>O Plano Pro oferece documentos e catálogo ilimitados, remoção de marca d'água, logotipo, assinatura digital, QR Code Pix/Link de pagamento, modelos extras e zero anúncios.</li>
+          <li>Assinaturas podem incluir período de teste gratuito (trial) conforme exibido na tela de compra. Após o período de teste, a assinatura é renovada automaticamente pelo valor e periodicidade (mensal ou anual) escolhidos, salvo cancelamento com pelo menos 24 horas de antecedência diretamente nas configurações da sua conta Google Play ou Apple App Store.</li>
+          <li>Você pode restaurar sua assinatura a qualquer momento pelo botão <em>Restaurar compras</em> dentro do aplicativo.</li>
+        </ul>
+
+        <h3>3. Responsabilidade pelos dados e backups</h3>
+        <p>Por ser um aplicativo offline-first, recomendamos utilizar periodicamente a função <em>Exportar Backup</em> nas Configurações. Não nos responsabilizamos por perda de dados decorrente de perda, dano, formatação ou desinstalação do dispositivo sem backup prévio.</p>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="content-en" class="hidden">
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <p class="meta">Last updated: November 30, 2026 · App: <strong>VeloDoc</strong> (<code>com.velodoc.app</code>)</p>
+
+        <p><strong>VeloDoc</strong> is built with a <strong>100% offline-first</strong> architecture designed to protect the privacy of independent contractors and small service businesses. This policy explains how data is handled in the app.</p>
+
+        <h3>1. Data stored exclusively on your device</h3>
+        <p>All business information you enter into VeloDoc — company profile (name, phone, Tax ID, logo, digital signature, payment link), client list, service catalog, estimates, receipts, and generated PDFs — is stored <strong>locally on your device only</strong> (local SQLite database). We do <strong>not</strong> operate a backend server to collect, read, sell, or store your documents or your clients' information.</p>
+
+        <h3>2. Backups and sharing</h3>
+        <p>When you share a PDF (SMS, WhatsApp, email) or export a JSON backup, the file is shared directly from your device through the apps you select. You are solely responsible for safeguarding exported backup files.</p>
+
+        <h3>3. Third-party services (Ads &amp; Subscriptions)</h3>
+        <ul>
+          <li><strong>Google AdMob (Free Plan):</strong> used to display non-intrusive banners and optional rewarded ads in the free version. Google may collect advertising identifiers, approximate IP address, and ad performance diagnostics under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Pro subscribers see zero ads.</li>
+          <li><strong>RevenueCat, Google Play, and Apple App Store (Pro Plan):</strong> used to process and verify subscriptions. We never see your credit card or billing details; payments are handled strictly by Google Play or the Apple App Store, and RevenueCat processes anonymous subscription identifiers to unlock Pro entitlements. See the <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
+        </ul>
+
+        <h3>4. Device permissions</h3>
+        <ul>
+          <li><strong>Photo Library / Camera (optional):</strong> used solely if you choose to add your company logo to PDF documents.</li>
+          <li><strong>Internet:</strong> used solely for displaying ads (Free Plan), verifying Pro subscriptions, and opening external links initiated by you.</li>
+        </ul>
+
+        <h3>5. Your rights and data deletion</h3>
+        <p>Because your business records remain on your device, you retain full control to edit, export, or delete them at any time within the app or by clearing app storage / uninstalling VeloDoc.</p>
+
+        <h3>6. Contact</h3>
+        <p>For privacy inquiries, please contact: <a href="mailto:atendimentoplusultravids@gmail.com"><strong>atendimentoplusultravids@gmail.com</strong></a>.</p>
+      </section>
+
+      <section id="terms">
+        <h2>Terms of Use &amp; Subscriptions</h2>
+        <p class="meta">Last updated: November 30, 2026</p>
+
+        <h3>1. Use of the application</h3>
+        <p>VeloDoc is a productivity tool for creating commercial estimates and receipts in PDF format. Generated documents are commercial records and do <strong>not</strong> replace government-mandated electronic tax invoices where required by local law.</p>
+
+        <h3>2. Free Plan and Pro Subscription</h3>
+        <ul>
+          <li>The Free Plan includes up to 5 documents per month (with optional extra credits via rewarded ads) and up to 10 catalog items.</li>
+          <li>The Pro Plan unlocks unlimited documents and catalog items, watermark removal, custom logo, digital signature, payment QR Code/link, extra PDF templates, and an ad-free experience.</li>
+          <li>Subscriptions may include a free trial as displayed on the purchase screen. Subscriptions automatically renew at the selected monthly or annual rate unless canceled at least 24 hours before the end of the current period through your Google Play or Apple App Store account settings.</li>
+          <li>You can restore prior purchases anytime using the <em>Restore Purchases</em> option in the app.</li>
+        </ul>
+
+        <h3>3. Data and backup responsibility</h3>
+        <p>Because VeloDoc operates offline-first, we recommend exporting a backup periodically in Settings. We are not responsible for data loss caused by device loss, damage, reset, or uninstallation without a prior backup.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 VeloDoc. All rights reserved.
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-pt').classList.toggle('hidden', lang !== 'pt');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('header-sub').textContent =
+        lang === 'pt' ? 'Política de Privacidade e Termos de Uso' : 'Privacy Policy & Terms of Use';
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('pt')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
